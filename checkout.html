@@ -1,0 +1,4 @@
+
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Checkout - Trendora</title><link rel="stylesheet" href="assets/style.css"><script src="assets/script.js" defer></script></head><body>
+<header class="header container"><div class="brand"><img src="assets/logo.svg" alt="logo"><div><strong>Trendora Mega Mart</strong></div></div></header><main class="container"><h2>Checkout - Cash on Delivery</h2>
+<form id="checkoutForm"><label>Name</label><input name="name" required><label>Phone</label><input name="phone" required><label>Address</label><textarea name="address" required></textarea><button class='btn' type='submit'>Place Order</button></form></main><footer>© 2025 Mr Zaroof Commercial Groups</footer><script>document.getElementById('checkoutForm').addEventListener('submit',function(e){e.preventDefault();localStorage.removeItem('T_CART');location.href='thankyou.html';});</script></body></html>

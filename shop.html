@@ -1,0 +1,5 @@
+
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shop - Trendora</title><link rel="stylesheet" href="assets/style.css"><script src="assets/script.js" defer></script></head><body>
+<header class="header container"><div class="brand"><img src="assets/logo.svg" alt="logo"><div><strong>Trendora Mega Mart</strong></div></div></header>
+<main class="container"><h2>Shop</h2><div class="grid" id="grid"></div></main><footer>© 2025 Mr Zaroof Commercial Groups</footer>
+<script>fetch('products.json').then(r=>r.json()).then(list=>{const grid=document.getElementById('grid');list.forEach(p=>{const el=document.createElement('div');el.className='card';el.innerHTML=`<a href='product.html?id=${p.id}'><img src='images/${p.image}'></a><h3>${p.name}</h3><div class='price'>PKR ${p.price}</div><button class='btn' onclick='addToCart(${p.id})'>Add to Cart</button>`;grid.appendChild(el);});});</script></body></html>

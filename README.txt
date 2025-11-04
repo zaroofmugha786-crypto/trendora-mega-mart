@@ -1,0 +1,1 @@
+Trendora Mega Mart - Full site (editable). Edit products.json and replace images in /images/. Customize contact.html for contact info.
